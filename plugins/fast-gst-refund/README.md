@@ -1,7 +1,7 @@
 # Fast GST Refund
 
-Generate Statement 3 and Annexure B Indian GST refund JSON, check records and get cited
-preparation guidance without the GST offline Excel utilities. Version: **1.3.1**.
+Generate Statement 3 and Annexure 3 (formerly Annexure B) Indian GST refund JSON, check records and get cited
+preparation guidance without the GST offline Excel utilities. Version: **1.5.0**.
 
 ## Tools
 
@@ -10,18 +10,20 @@ preparation guidance without the GST offline Excel utilities. Version: **1.3.1**
 | `get_refund_checklist`        | Build a preparation checklist.                                             |
 | `search_refund_guides`        | Find public preparation guidance.                                          |
 | `read_refund_guide`           | Read a guide with sources and source-check dates.                          |
-| `explain_upload_error`        | Explain Statement 3 and Annexure B upload issues.                          |
+| `explain_upload_error`        | Explain Statement 3 and Annexure 3 upload issues.                          |
 | `check_receipt_allocation`    | Check anonymous invoice-to-receipt allocation arithmetic.                  |
 | `get_statement3_requirements` | List Statement 3 fields and the source records they need.                  |
 | `validate_statement3`         | Check export invoices and bank-realisation records before generation.      |
 | `generate_statement3`         | Create Statement 3 JSON from checked records.                              |
-| `get_annexure_b_requirements` | List Annexure B fields and the source records they need.                   |
+| `get_annexure_b_requirements` | List Annexure 3 fields and the source records they need.                   |
 | `validate_annexure_b`         | Check purchase entries and reviewed ITC/reversal totals before generation. |
-| `generate_annexure_b`         | Create Annexure B JSON from checked records.                               |
+| `generate_annexure_b`         | Create Annexure 3 JSON from checked records.                               |
 
 Try: “Help me check my Statement 3 entries and create the JSON”, “Tell me which
-records Annexure B needs”, or “Check these anonymous invoice-to-receipt allocations”.
-The included skill explains the requirements → validate → generate workflow.
+records Annexure 3 needs”, or “Check these anonymous invoice-to-receipt allocations”.
+The included skill explains the requirements → validate → generate workflow. The
+tools follow the revised RFD-01 of December 2026: Statement 3 JSON version 5.0
+(one row per HSN/SAC line with its BRC/FIRC) and Annexure 3 version 1.0.
 
 Guidance and checks are free. Downloads cost **₹499 + GST once per GSTIN and
 refund period**, including both files and further downloads after corrections.
@@ -53,8 +55,8 @@ or billing APIs. Never put passwords, email sign-in codes or tokens in tool argu
 ## Data and permissions
 
 Only the validation and generation tools accept their documented taxpayer fields, with the
-user's permission. Validation stores no records. Browser handoffs and generated
-files expire after 24 hours. Keep identifiers and source documents out of the
+user's permission. Validation stores no records. Browser links expire after
+24 hours. Keep identifiers and source documents out of the
 five guidance/arithmetic tools; allocation checks use anonymous row references
 and integer INR paise. Arithmetic validity does not determine tax eligibility.
 

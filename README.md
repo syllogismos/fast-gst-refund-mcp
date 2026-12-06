@@ -1,6 +1,6 @@
 # Fast GST Refund MCP
 
-Generate **Statement 3 and Annexure B JSON** for Indian service-export GST refund
+Generate **Statement 3 and Annexure 3 (formerly Annexure B) JSON** for Indian service-export GST refund
 preparation, without the GST offline Excel utilities. Eleven MCP tools check records,
 create the files and provide cited preparation guidance.
 
@@ -11,14 +11,14 @@ Connect to **https://fastgstrefund.com/mcp** using Streamable HTTP.
 | `get_refund_checklist`        | Build a preparation checklist.                                             |
 | `search_refund_guides`        | Find public preparation guidance.                                          |
 | `read_refund_guide`           | Read a guide with sources and source-check dates.                          |
-| `explain_upload_error`        | Explain Statement 3 and Annexure B upload issues.                          |
+| `explain_upload_error`        | Explain Statement 3 and Annexure 3 upload issues.                          |
 | `check_receipt_allocation`    | Check anonymous invoice-to-receipt allocation arithmetic.                  |
 | `get_statement3_requirements` | List Statement 3 fields and the source records they need.                  |
 | `validate_statement3`         | Check export invoices and bank-realisation records before generation.      |
 | `generate_statement3`         | Create Statement 3 JSON from checked records.                              |
-| `get_annexure_b_requirements` | List Annexure B fields and the source records they need.                   |
+| `get_annexure_b_requirements` | List Annexure 3 fields and the source records they need.                   |
 | `validate_annexure_b`         | Check purchase entries and reviewed ITC/reversal totals before generation. |
-| `generate_annexure_b`         | Create Annexure B JSON from checked records.                               |
+| `generate_annexure_b`         | Create Annexure 3 JSON from checked records.                               |
 
 ## Access and downloads
 
@@ -45,8 +45,8 @@ Keep identifiers and source documents out of the five guidance/arithmetic tools.
 ## Registry and updates
 
 Official MCP Registry identity: `com.fastgstrefund/fast-gst-refund`.
-The registry manifest in `server.json`, hosted server and connector bundle are
-version `1.3.1`. Registry metadata and marketplace packages have separate
+The registry manifest in `server.json` is version `1.3.1`; the connector bundle
+is version `1.5.0`. Registry metadata and marketplace packages have separate
 publication steps. Clients discover the
 current remote tools through MCP `tools/list` at the stable endpoint.
 

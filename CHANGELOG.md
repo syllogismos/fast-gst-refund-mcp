@@ -1,5 +1,13 @@
 # Changelog
 
+## Connector bundle 1.5.0 — 6 December 2026
+
+Follows the revised RFD-01 of December 2026. Statement 3 is written in JSON
+version 5.0: one row per HSN/SAC line with its BRC/FIRC, and no separate
+receipts list. Annexure B is now called Annexure 3 (formerly Annexure B). The
+skill and README describe the new layout. The endpoint, tool names, sign-in and
+prices are unchanged. The registry manifest in `server.json` stays at 1.3.1.
+
 ## Connector bundle and registry metadata 1.3.1 — 8 October 2026
 
 Adds Statement 3 and Annexure B JSON preparation to the original five guidance
