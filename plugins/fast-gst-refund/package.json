@@ -1,6 +1,6 @@
 {
   "name": "@syllogismos/fast-gst-refund",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Prepare Indian GST refund records, validate entries and generate Statement 3 and Annexure 3 (formerly Annexure B) JSON.",
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://fastgstrefund.com/for-agents/",
@@ -15,7 +15,6 @@
     ".mcp.json",
     "openclaw.plugin.json",
     "skills/gst-refund-preparation/SKILL.md",
-    "assets/icon.png",
     "README.md",
     "LICENSE"
   ]

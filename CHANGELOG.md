@@ -1,5 +1,13 @@
 # Changelog
 
+## Connector bundle 1.5.1 — 8 December 2026
+
+No image files in the bundle, so that every file can be reviewed as text: the
+icon PNGs are removed, and the Grok manifest's logo points to
+https://fastgstrefund.com/logo-512.png. The Claude manifest gains a display
+name and support, terms and documentation links. Skill, endpoint, tools and
+prices are unchanged.
+
 ## Connector bundle 1.5.0 — 6 December 2026
 
 Follows the revised RFD-01 of December 2026. Statement 3 is written in JSON

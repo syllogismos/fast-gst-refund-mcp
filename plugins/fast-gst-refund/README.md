@@ -1,7 +1,7 @@
 # Fast GST Refund
 
 Generate Statement 3 and Annexure 3 (formerly Annexure B) Indian GST refund JSON, check records and get cited
-preparation guidance without the GST offline Excel utilities. Version: **1.5.0**.
+preparation guidance without the GST offline Excel utilities. Version: **1.5.1**.
 
 ## Tools
 
