@@ -1,7 +1,7 @@
 # Fast GST Refund
 
 Generate Statement 3 and Annexure 3 (formerly Annexure B) Indian GST refund JSON, check records and get cited
-preparation guidance without the GST offline Excel utilities. Version: **1.5.3**.
+preparation guidance without the GST offline Excel utilities. Version: **1.5.4**.
 
 ## Tools
 
@@ -25,23 +25,23 @@ The included skill explains the requirements → validate → generate workflow.
 tools follow the revised RFD-01 of December 2026: Statement 3 JSON version 5.0
 (one row per HSN/SAC line with its BRC/FIRC) and Annexure 3 version 1.0.
 
-Guidance and checks are free. Downloads cost **₹499 + GST once per GSTIN and
-refund period**, including both files and further downloads after corrections.
+Guidance and checks are free. The files cost **₹499 + GST once per GSTIN and
+refund period**, including both files and new copies after corrections.
 With OAuth and access for that GSTIN and period, the generator returns the file
-directly. Otherwise it gives a 24-hour browser link for signing in and completing
-the download. The user handles payment on the website. The assistant does not
-charge a card, retrieve billing details or log into the GST portal. The taxpayer
-reviews and uploads the files themselves.
+directly. Otherwise it gives a 24-hour browser link for signing in and getting
+the files on the website. The user handles payment on the website. The assistant
+does not charge a card, retrieve billing details or log into the GST portal. The
+taxpayer reviews and uploads the files themselves.
 
-## Connection and package contents
+## Connection and contents
 
-The endpoint is **https://fastgstrefund.com/mcp**, using Streamable HTTP. The
-bundle holds manifests for Claude Code, Grok Build and OpenClaw, one usage skill
-and the connection to that endpoint. It runs no code on your machine.
+The bundle connects to the Fast GST Refund MCP server over Streamable HTTP. It
+holds manifests for Claude Code, Grok Build and OpenClaw, one usage skill and
+that connection. It runs no code on your machine.
 
-Add the bundle through your client's plugin directory or marketplace. Use a
-client that supports the bundle's skill and a remote MCP connection.
-[Direct MCP setup](https://fastgstrefund.com/for-agents/) is also available.
+Add the bundle through your client's plugin directory or marketplace, in a
+client that supports the bundle's skill and a remote MCP connection. The Fast GST
+Refund website also explains a direct MCP connection.
 
 Sign-in is optional and happens only in the client's own connection flow. It
 gives the generator tools access to files the account has paid for, and nothing
@@ -55,29 +55,23 @@ user's permission. Validation stores no records. Browser links expire after
 five guidance/arithmetic tools; allocation checks use anonymous row references
 and integer INR paise. Arithmetic validity does not determine tax eligibility.
 
-The configured tool endpoint is `fastgstrefund.com`. Reading citations may also
-involve the linked public sources. Operational analytics exclude tool arguments,
-results and taxpayer identity; random request IDs are not persistent user IDs.
-The [privacy page](https://fastgstrefund.com/privacy/) explains how to turn
-analytics off.
+The tools run on the Fast GST Refund server. Reading citations may also involve
+the linked public sources. Operational analytics exclude tool arguments, results
+and taxpayer identity; random request IDs are not persistent user IDs. The Fast
+GST Refund privacy page explains how to turn analytics off.
 
 ## Updates, ownership and support
 
-Maintained by Fast GST Refund, through the owner's
-GitHub account, `syllogismos`. The public distribution repository contains no
-hosted implementation or taxpayer records.
+Maintained by Fast GST Refund, through the owner's GitHub account,
+`syllogismos`. The public distribution repository contains no hosted
+implementation or taxpayer records.
 
 Package updates receive a new version. Marketplace records that pin a commit or
 package version need their own update. Clients discover remote tool changes at
-the stable endpoint. See the [connection guide](https://fastgstrefund.com/for-agents/)
-for the current tools, authentication and pricing.
+the stable endpoint. The connection guide on the Fast GST Refund website lists
+the current tools, authentication and pricing.
 
-The [connector distribution licence](https://github.com/syllogismos/fast-gst-refund-mcp/blob/main/plugins/fast-gst-refund/LICENSE) permits installation, use and
-unmodified redistribution of this bundle. The hosted implementation remains
-proprietary and is not included.
-
-[Support](https://fastgstrefund.com/support/) ·
-[Privacy](https://fastgstrefund.com/privacy/) ·
-[Terms](https://fastgstrefund.com/terms/)
-
-Contact: support@fastgstrefund.com.
+This bundle comes with a distribution licence that permits its use and
+unmodified redistribution. The hosted implementation remains proprietary and is
+not included. Support, privacy and terms pages are on the Fast GST Refund
+website.

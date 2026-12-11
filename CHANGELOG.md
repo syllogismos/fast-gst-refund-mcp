@@ -1,5 +1,14 @@
 # Changelog
 
+## Connector bundle 1.5.4 — 11 December 2026
+
+For the Claude plugin directory's policy: no file inside the plugin names
+another, and only the link fields and the MCP connection carry addresses. The
+manifests drop the licence field that named the licence file; the plugin README
+carries no addresses or file names (its links are in this README); the licence
+names the website's Terms and Privacy pages instead of their addresses, with
+the same permissions. Skill, endpoint, tools and prices are unchanged.
+
 ## Connector bundle 1.5.3 — 11 December 2026
 
 The Claude manifest names the plugin "Fast GST Refund" again (displayName), the

@@ -46,14 +46,15 @@ Keep identifiers and source documents out of the five guidance/arithmetic tools.
 
 Official MCP Registry identity: `com.fastgstrefund/fast-gst-refund`.
 The registry manifest in `server.json` is version `1.3.1`; the connector bundle
-is version `1.5.3`. Registry metadata and marketplace packages have separate
+is version `1.5.4`. Registry metadata and marketplace packages have separate
 publication steps. Clients discover the
 current remote tools through MCP `tools/list` at the stable endpoint.
 
 This repository contains connection documentation, registry metadata and a
 [connector bundle](plugins/fast-gst-refund/) for compatible Claude Code, Grok Build
 and OpenClaw clients. The hosted implementation is proprietary and is not
-included. The bundle has its own limited distribution licence in its LICENSE file.
+included. The bundle has its own limited
+[distribution licence](plugins/fast-gst-refund/LICENSE).
 
 Check the changelog and connection guide when tools, authentication or pricing
 change. Installing a bundle locally does not require a directory listing.
