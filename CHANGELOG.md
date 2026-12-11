@@ -1,5 +1,12 @@
 # Changelog
 
+## Connector bundle 1.5.5 — 11 December 2026
+
+For the Claude plugin directory's policy: the skill describes the generator's
+browser page in plain words instead of naming its response and input fields, so
+no plugin text names a link field. Behaviour, endpoint, tools and prices are
+unchanged.
+
 ## Connector bundle 1.5.4 — 11 December 2026
 
 For the Claude plugin directory's policy: no file inside the plugin names
