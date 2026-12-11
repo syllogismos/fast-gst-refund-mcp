@@ -1,7 +1,7 @@
 # Fast GST Refund
 
 Generate Statement 3 and Annexure 3 (formerly Annexure B) Indian GST refund JSON, check records and get cited
-preparation guidance without the GST offline Excel utilities. Version: **1.5.5**.
+preparation guidance without the GST offline Excel utilities. Version: **1.5.6**.
 
 ## Tools
 
@@ -36,7 +36,7 @@ taxpayer reviews and uploads the files themselves.
 ## Connection and contents
 
 The bundle connects to the Fast GST Refund MCP server over Streamable HTTP. It
-holds manifests for Claude Code, Grok Build and OpenClaw, one usage skill and
+holds manifests for Claude Code and OpenClaw, one usage skill and
 that connection. It runs no code on your machine.
 
 Add the bundle through your client's plugin directory or marketplace, in a

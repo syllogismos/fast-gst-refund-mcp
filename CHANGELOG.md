@@ -1,5 +1,13 @@
 # Changelog
 
+## Connector bundle 1.5.6 — 12 December 2026
+
+For the Claude plugin directory's policy: the Grok Build manifest leaves the
+bundle. Its link fields were outside the Claude manifest and named the same
+fields as the Claude manifest and the MCP connection. The Grok marketplace entry
+stays pinned to an earlier commit. Skill, endpoint, tools and prices are
+unchanged.
+
 ## Connector bundle 1.5.5 — 11 December 2026
 
 For the Claude plugin directory's policy: the skill describes the generator's
