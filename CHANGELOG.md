@@ -1,5 +1,10 @@
 # Changelog
 
+## Connector bundle 1.5.3 — 11 December 2026
+
+The Claude manifest names the plugin "Fast GST Refund" again (displayName), the
+name on its directory listing. Nothing else changes.
+
 ## Connector bundle 1.5.2 — 11 December 2026
 
 No commands, settings-file names or web addresses inside the plugin files, for
