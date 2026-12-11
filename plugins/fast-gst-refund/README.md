@@ -1,7 +1,7 @@
 # Fast GST Refund
 
 Generate Statement 3 and Annexure 3 (formerly Annexure B) Indian GST refund JSON, check records and get cited
-preparation guidance without the GST offline Excel utilities. Version: **1.5.1**.
+preparation guidance without the GST offline Excel utilities. Version: **1.5.2**.
 
 ## Tools
 
@@ -35,22 +35,17 @@ reviews and uploads the files themselves.
 
 ## Connection and package contents
 
-The endpoint is **https://fastgstrefund.com/mcp**, using Streamable HTTP.
-The `.mcp.json` file declares it as `type: "http"`. The package includes manifests
-for Claude Code, Grok Build and OpenClaw, together with one usage skill and an icon.
-There are no hooks, local executable code, install scripts, runtime dependencies
-or required secrets.
+The endpoint is **https://fastgstrefund.com/mcp**, using Streamable HTTP. The
+bundle holds manifests for Claude Code, Grok Build and OpenClaw, one usage skill
+and the connection to that endpoint. It runs no code on your machine.
 
-Install this directory through a compatible client's plugin installer, or use
-its marketplace entry when available. For OpenClaw, run
-`openclaw plugins install ./plugins/fast-gst-refund` from a checkout of this public
-repository, then inspect with `openclaw plugins inspect fast-gst-refund`.
-Use a client that supports the bundle's skill and remote MCP connection.
+Add the bundle through your client's plugin directory or marketplace. Use a
+client that supports the bundle's skill and a remote MCP connection.
 [Direct MCP setup](https://fastgstrefund.com/for-agents/) is also available.
 
-OAuth uses automatic client registration and the `refund:generate` scope.
-Granting it permits generator/file access; it does not grant access to account
-or billing APIs. Never put passwords, email sign-in codes or tokens in tool arguments.
+Sign-in is optional and happens only in the client's own connection flow. It
+gives the generator tools access to files the account has paid for, and nothing
+else on the account. Never put a sign-in code or a GST password in a tool input.
 
 ## Data and permissions
 
@@ -63,9 +58,8 @@ and integer INR paise. Arithmetic validity does not determine tax eligibility.
 The configured tool endpoint is `fastgstrefund.com`. Reading citations may also
 involve the linked public sources. Operational analytics exclude tool arguments,
 results and taxpayer identity; random request IDs are not persistent user IDs.
-To disable analytics, add `"headers": {"X-GST-Analytics": "off"}` to the MCP server
-entry. This bundle does not set a client-attribution header. See the
-[privacy page](https://fastgstrefund.com/privacy/).
+The [privacy page](https://fastgstrefund.com/privacy/) explains how to turn
+analytics off.
 
 ## Updates, ownership and support
 

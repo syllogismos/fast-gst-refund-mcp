@@ -46,7 +46,7 @@ Keep identifiers and source documents out of the five guidance/arithmetic tools.
 
 Official MCP Registry identity: `com.fastgstrefund/fast-gst-refund`.
 The registry manifest in `server.json` is version `1.3.1`; the connector bundle
-is version `1.5.1`. Registry metadata and marketplace packages have separate
+is version `1.5.2`. Registry metadata and marketplace packages have separate
 publication steps. Clients discover the
 current remote tools through MCP `tools/list` at the stable endpoint.
 

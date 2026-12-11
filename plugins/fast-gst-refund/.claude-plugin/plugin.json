@@ -1,11 +1,9 @@
 {
   "name": "fast-gst-refund",
-  "displayName": "Fast GST Refund",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Prepare Indian GST refund records, validate entries and generate Statement 3 and Annexure 3 (formerly Annexure B) JSON.",
   "author": {
     "name": "Fast GST Refund",
-    "email": "support@fastgstrefund.com",
     "url": "https://fastgstrefund.com"
   },
   "homepage": "https://fastgstrefund.com/for-agents/",
@@ -20,8 +18,5 @@
     "statement-3",
     "annexure-3",
     "india"
-  ],
-  "supportUrl": "https://fastgstrefund.com/support/",
-  "termsOfServiceUrl": "https://fastgstrefund.com/terms/",
-  "documentationUrl": "https://fastgstrefund.com/guides/gst-refund-software-mcp-connection/"
+  ]
 }

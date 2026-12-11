@@ -1,5 +1,14 @@
 # Changelog
 
+## Connector bundle 1.5.2 — 11 December 2026
+
+No commands, settings-file names or web addresses inside the plugin files, for
+the Claude plugin directory's policy. The skill and the manifests' descriptions
+carry no addresses: links stay in the manifests' link fields and in this
+repository's README files. The Claude manifest drops its listing-only fields and
+contact email, the Grok manifest its email and logo, and the npm package file
+is removed. Skill workflow, endpoint, tools and prices are unchanged.
+
 ## Connector bundle 1.5.1 — 8 December 2026
 
 No image files in the bundle, so that every file can be reviewed as text: the
