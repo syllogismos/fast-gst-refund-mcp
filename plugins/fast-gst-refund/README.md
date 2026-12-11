@@ -63,7 +63,7 @@ GST Refund privacy page explains how to turn analytics off.
 ## Updates, ownership and support
 
 Maintained by Fast GST Refund, through the owner's GitHub account,
-`syllogismos`. The public distribution repository contains no hosted
+`syllogismos`. This public package contains no hosted
 implementation or taxpayer records.
 
 Package updates receive a new version. Marketplace records that pin a commit or

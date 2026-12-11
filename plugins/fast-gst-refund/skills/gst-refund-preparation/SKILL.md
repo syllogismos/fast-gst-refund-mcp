@@ -5,13 +5,13 @@ description: Prepare Indian service-export GST refund working using checklists, 
 
 # GST refund preparation
 
-Use the bundled Fast GST Refund tools for the requested preparation step. Infer the stage/topic from the user's question when clear; ask only for information needed to select the workflow. Keep the answer focused on the next useful action and cite the returned source URLs.
+Use the bundled Fast GST Refund tools for the requested preparation step. Infer the stage/topic from the user's question when clear; ask only for information needed to select the workflow. Keep the answer focused on the next useful action and cite the returned sources.
 
 ## Answer from the preparation tools
 
 - The tools contain the distilled preparation guidance, utility field rules, source-record mappings and worked examples. Start with the tool for the user's task and use its results to answer. A checklist or document-requirements question does not need to become a broader legal assessment.
 - For a service-export Statement 3 checklist and the records needed for both JSON files, call `get_refund_checklist` with `stage: preparing` and `need: statement3`, plus `get_statement3_requirements` and `get_annexure_b_requirements` with no inputs. These independent calls provide the checklist, field schemas, accepted formats, source records and utility versions. Present the checklist, then explain which records supply each document's fields. No taxpayer data is needed for this step.
-- Read the requirements' `sources`, `accepted`, `inputSchema` and applicable `fieldRulesBySupplyType`. Use `search_refund_guides` and `read_refund_guide` for worked examples or an explanation beyond those fields. Retrieve the guide through MCP rather than reconstructing it from memory. Cite the returned URLs and preserve source-check dates; a checked date is not proof of a later rule change.
+- Read the requirements' `sources`, `accepted`, `inputSchema` and applicable `fieldRulesBySupplyType`. Use `search_refund_guides` and `read_refund_guide` for worked examples or an explanation beyond those fields. Retrieve the guide through MCP rather than reconstructing it from memory. Cite the returned sources and preserve source-check dates; a checked date is not proof of a later rule change.
 - Complete ordinary preparation answers from this material when it covers the question. Web research remains available for a specific gap, conflicting evidence, a requested current-law check or a topic outside the library. Identify what needs verifying instead of routinely repeating research already supplied by the tools. External research is not evidence that records passed validation or that a file was generated.
 
 ## Connect to the tools
